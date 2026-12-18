@@ -13,7 +13,7 @@ public class DCAMixinPlugin implements IMixinConfigPlugin {
 
     private static boolean etceteraloaded() {
         try {
-            Class.forName("com.ninni.etcetera.Etcetera");
+            Class.forName("com.ninni.etcetera.Etcetera", false, ClassLoader.getSystemClassLoader());
             return true;
         } catch (ClassNotFoundException e) {
             return false;

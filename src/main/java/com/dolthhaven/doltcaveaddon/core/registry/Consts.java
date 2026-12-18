@@ -1,14 +1,17 @@
 package com.dolthhaven.doltcaveaddon.core.registry;
 
+import com.dolthhaven.doltcaveaddon.util.RegUtils;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.Item;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.common.conditions.ModLoadedCondition;
 
 public class Consts {
     public static class Mod {
         public static final ModId CAVERNS_AND_CHASMS = new ModId("caverns_and_chasms");
+        public static final ModId ETCETERA = new ModId("etcetera");
         public static final ModId QUARK = new ModId("quark");
         public static final ModId SPAWN = new ModId("spawn");
         public static final ModId WINDSWEPT = new ModId("windswept");
@@ -29,6 +32,10 @@ public class Consts {
 
         public ResourceLocation rl(String path) {
             return ResourceLocation.fromNamespaceAndPath(id, path);
+        }
+
+        public Item item(String path) {
+            return RegUtils.item(rl(path));
         }
 
         public MutableComponent translatable(String path) {
