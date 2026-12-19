@@ -37,7 +37,7 @@ public class DCAMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
-        if (mixinClassName.equals("com.dolthhaven.doltcaveaddon.core.mixin.C2SPricklyCanMixin")) {
+        if (mixinClassName.equals("com.dolthhaven.doltcaveaddon.core.mixin.C2SPricklyCanMixin") || mixinClassName.equals("com.dolthhaven.doltcaveaddon.core.mixin.MobMixin")) {
             return etceteraloaded();
         } else if (mixinClassName.equals("com.dolthhaven.doltcaveaddon.core.mixin.DesolateDaggerMixin")) {
             return doltsmetadelightsanddungeonsdelightloaded();

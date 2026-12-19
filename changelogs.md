@@ -1,0 +1,1 @@
+- mobs can now occasionally spawn with etcetera hats and sweaters
